@@ -29,3 +29,11 @@ Built a continuous regression pipeline (`task2_housing_regression.ipynb`) using 
 - **Preprocessing Pipeline:** Applied median imputation and `StandardScaler` to numeric features and most-frequent imputation with `OneHotEncoder` to categorical features inside a `ColumnTransformer`.
 - **Model Tuning & Comparison:** Evaluated OLS (`LinearRegression`), `Ridge` (L2), and `Lasso` (L1) tuned with `GridSearchCV` using RMSE, MAE, and R².
 - **Residual Analysis:** Plotted predicted-vs.-actual scatter charts and residual distributions for each model.
+
+## Task 3: Predictive Customer Churn Classifier (Random Forest & XGBoost)
+
+Built a supervised churn classification pipeline (`task3_churn_classifier.ipynb`) on telecom customer records (`Churn`) to handle class imbalance, optimize ROC-AUC above 0.80, and identify key churn drivers.
+
+- **Data Cleaning & Preprocessing:** Converted `TotalCharges` to numeric, handled missing values with imputation, standardized numeric features with `StandardScaler`, and encoded categorical attributes with `OneHotEncoder` inside a `ColumnTransformer`.
+- **Class Imbalance & Modeling:** Addressed target imbalance using class weighting / `scale_pos_weight` and trained `RandomForestClassifier` and `XGBClassifier` with stratified cross-validation.
+- **Evaluation & Feature Importance:** Plotted ROC-AUC curves (targeting >0.80 AUC) and confusion matrices alongside bar charts of the top 10 most influential features.
