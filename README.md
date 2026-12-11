@@ -19,3 +19,13 @@ The notebook (`task1_classification_pipeline.ipynb`) follows a modular machine l
 ```text
 ├── task1_classification_pipeline.ipynb   # Complete Jupyter Notebook with code, metrics, and charts
 └── README.md                             # Project documentation, architecture, and setup guide
+```
+
+## Task 2: Real Estate Housing Price Prediction (Ridge & Lasso Regression)
+
+Built a continuous regression pipeline (`task2_housing_regression.ipynb`) using the housing dataset (`median_house_value`) to compare regularized and unregularized linear models and evaluate prediction errors.
+
+- **Feature Engineering & EDA:** Created interaction and ratio features and inspected feature correlations using a heatmap.
+- **Preprocessing Pipeline:** Applied median imputation and `StandardScaler` to numeric features and most-frequent imputation with `OneHotEncoder` to categorical features inside a `ColumnTransformer`.
+- **Model Tuning & Comparison:** Evaluated OLS (`LinearRegression`), `Ridge` (L2), and `Lasso` (L1) tuned with `GridSearchCV` using RMSE, MAE, and R².
+- **Residual Analysis:** Plotted predicted-vs.-actual scatter charts and residual distributions for each model.
